@@ -1,0 +1,5 @@
+{
+  "name": "AI Website Chatbot",
+  "description": "An intelligent chatbot that can answer questions about a website's content by leveraging Google Search. Provide a URL and ask the bot anything about its content.",
+  "requestFramePermissions": []
+}
